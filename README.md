@@ -8,7 +8,7 @@ My work focuses on turning research ideas into usable systems — from real-time
 
 ---
 
-## 🧠 What I Build
+##  What I Build
 
 - Multimodal AI and machine learning systems
 - Computer vision and real-time inference pipelines
