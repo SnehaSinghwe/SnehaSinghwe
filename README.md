@@ -1,4 +1,4 @@
-# Hi, I'm Sneha Singh 👋
+# Hi, I'm Sneha Singh 
 
 ### ML Engineer | AI Systems | Computer Vision | GenAI
 
